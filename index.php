@@ -2,21 +2,20 @@
 
 declare(strict_types=1);
 
-require __DIR__ . '/functions.php';
+require __DIR__ . '/site.php';
 
-$lang = language();
-$siteTitle = text(
-    'Молочна фабрика «Молочний край»',
-    'Dairy Factory «Milky Region»',
-    'Fábrica láctea «Tierras Lecheras»'
-)[$lang];
+use Lab8\Site;
+use Lab8\SourceJson;
+
+$site = new Site(new SourceJson(__DIR__ . '/data.json'));
+$lang = Site::language();
 ?>
 <!doctype html>
 <html lang="<?= htmlspecialchars($lang) ?>">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title><?= htmlspecialchars($siteTitle) ?></title>
+    <title><?= htmlspecialchars($site->title()) ?></title>
     <style>
         :root {
             --blue: #1d5b73;
@@ -124,19 +123,21 @@ $siteTitle = text(
 <body>
 <div class="page">
     <header id="top">
-        <div class="brand"><?= htmlspecialchars($siteTitle) ?></div>
-        <?= languageMenu($lang) ?>
+        <div class="brand"><?= htmlspecialchars($site->title()) ?></div>
+        <?= Site::languageMenu() ?>
     </header>
     <main>
-        <?= contents() ?>
+        <?= $site->contents() ?>
     </main>
     <footer>
-        <span><?= htmlspecialchars($siteTitle) ?></span>
-        <span><?= htmlspecialchars(text(
-            'Свіжість · Якість · Натуральність',
-            'Freshness · Quality · Naturalness',
-            'Frescura · Calidad · Naturalidad'
-        )[$lang]) ?></span>
+        <span><?= htmlspecialchars($site->title()) ?></span>
+        <span>
+            <?= htmlspecialchars(match ($lang) {
+                'uk' => 'Свіжість · Якість · Натуральність',
+                'sp' => 'Frescura · Calidad · Naturalidad',
+                default => 'Freshness · Quality · Naturalness',
+            }) ?>
+        </span>
     </footer>
 </div>
 </body>
