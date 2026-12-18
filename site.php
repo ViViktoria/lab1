@@ -9,7 +9,7 @@ require_once __DIR__ . '/source_json.php';
 
 class Site
 {
-    public function __construct(private SourceJson $source)
+    public function __construct(private SourceInterface $source)
     {
     }
 

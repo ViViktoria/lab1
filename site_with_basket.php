@@ -8,7 +8,7 @@ require_once __DIR__ . '/site.php';
 
 final class SiteWithBasket extends Site
 {
-    public function __construct(private SourceJson $sourceObject)
+    public function __construct(private SourceInterface $sourceObject)
     {
         parent::__construct($sourceObject);
 

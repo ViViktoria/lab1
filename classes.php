@@ -41,7 +41,7 @@ abstract class Collection
 final class Product
 {
     public function __construct(
-        private SourceJson $source,
+        private SourceInterface $source,
         private string $sectionKey,
         private int|string $key
     ) {
@@ -86,7 +86,7 @@ final class Product
 final class Products extends Collection
 {
     public function __construct(
-        private SourceJson $source,
+        private SourceInterface $source,
         private string $sectionKey
     ) {
         parent::__construct($source->productKeys($sectionKey));
@@ -109,7 +109,7 @@ final class Section
     private array $data;
 
     public function __construct(
-        private SourceJson $source,
+        private SourceInterface $source,
         private string $key
     ) {
         $this->data = $source->sectionData($key);
@@ -131,7 +131,7 @@ final class Section
 
 final class Sections extends Collection
 {
-    public function __construct(private SourceJson $source)
+    public function __construct(private SourceInterface $source)
     {
         parent::__construct($source->sectionKeys());
     }

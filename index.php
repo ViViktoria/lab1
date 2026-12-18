@@ -3,12 +3,13 @@
 declare(strict_types=1);
 
 require __DIR__ . '/site_with_basket.php';
+require __DIR__ . '/source_sqlite.php';
 
 use Lab8\Site;
 use Lab8\SiteWithBasket;
-use Lab8\SourceJson;
+use Lab8\SourceSqlite;
 
-$site = new SiteWithBasket(new SourceJson(__DIR__ . '/data.json'));
+$site = new SiteWithBasket(new SourceSqlite(__DIR__ . '/data.db'));
 $lang = Site::language();
 ?>
 <!doctype html>

@@ -4,7 +4,15 @@ declare(strict_types=1);
 
 namespace Lab8;
 
-final class SourceJson
+interface SourceInterface
+{
+    public function sectionKeys(): array;
+    public function sectionData(string $key): array;
+    public function productKeys(string $sectionKey): array;
+    public function productData(string $sectionKey, string|int $productKey): array;
+}
+
+final class SourceJson implements SourceInterface
 {
     private array $sections;
 
