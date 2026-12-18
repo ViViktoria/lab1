@@ -1,0 +1,167 @@
+{
+  "yogurt": {
+    "title": {
+      "uk": "Полуничні йогурти",
+      "en": "Strawberry yogurts",
+      "sp": "Yogures de fresa"
+    },
+    "image": "images/yogurt.svg",
+    "products": [
+      {
+        "name": {"uk": "Йогурт 300 г", "en": "Yogurt 300 g", "sp": "Yogur 300 g"},
+        "price": "28",
+        "note": {
+          "uk": "Ніжний йогурт із натурального молока та полуничних шматочків.",
+          "en": "Delicate yogurt with natural milk and strawberry pieces.",
+          "sp": "Suave yogur con leche natural y trozos de fresa."
+        }
+      },
+      {
+        "name": {"uk": "Йогурт 500 г", "en": "Yogurt 500 g", "sp": "Yogur 500 g"},
+        "price": "42",
+        "note": {
+          "uk": "Збільшена упаковка для всієї родини.",
+          "en": "A larger pack for the whole family.",
+          "sp": "Envase grande para toda la familia."
+        }
+      },
+      {
+        "name": {"uk": "Йогурт 900 г", "en": "Yogurt 900 g", "sp": "Yogur 900 g"},
+        "price": "68",
+        "note": {
+          "uk": "Сімейний формат із соковитою полуницею.",
+          "en": "Family size with juicy strawberries.",
+          "sp": "Formato familiar con jugosas fresas."
+        }
+      },
+      {
+        "name": {"uk": "Йогурт без цукру", "en": "Sugar-free yogurt", "sp": "Yogur sin azúcar"},
+        "price": "35",
+        "note": {
+          "uk": "Легкий йогурт без доданого цукру.",
+          "en": "Light yogurt with no added sugar.",
+          "sp": "Yogur ligero sin azúcar añadido."
+        }
+      },
+      {
+        "name": {"uk": "Йогурт із висівками", "en": "Yogurt with bran", "sp": "Yogur con salvado"},
+        "price": "39",
+        "note": {
+          "uk": "Йогурт із поживними висівками для ситного сніданку.",
+          "en": "Yogurt with nutritious bran for a filling breakfast.",
+          "sp": "Yogur con salvado nutritivo para un desayuno completo."
+        }
+      }
+    ]
+  },
+  "cheese": {
+    "title": {
+      "uk": "Домашній сир",
+      "en": "Homemade cheese",
+      "sp": "Queso casero"
+    },
+    "image": "images/cheese.svg",
+    "products": [
+      {
+        "name": {"uk": "Сир класичний", "en": "Classic cheese", "sp": "Queso clásico"},
+        "price": "55",
+        "note": {
+          "uk": "М’який сир із природним молочним смаком.",
+          "en": "Soft cheese with a natural milk flavor.",
+          "sp": "Queso suave con sabor natural a leche."
+        }
+      },
+      {
+        "name": {"uk": "Сир із зеленню", "en": "Cheese with herbs", "sp": "Queso con hierbas"},
+        "price": "62",
+        "note": {
+          "uk": "Сир із кропом та петрушкою.",
+          "en": "Cheese with dill and parsley.",
+          "sp": "Queso con eneldo y perejil."
+        }
+      },
+      {
+        "name": {"uk": "Сир 5% жирності", "en": "5% fat cheese", "sp": "Queso con 5% de grasa"},
+        "price": "58",
+        "note": {
+          "uk": "Легкий сир із високим вмістом білка.",
+          "en": "Light cheese with a high protein content.",
+          "sp": "Queso ligero con alto contenido de proteína."
+        }
+      },
+      {
+        "name": {"uk": "Сир у брикеті", "en": "Cheese brick", "sp": "Queso en bloque"},
+        "price": "64",
+        "note": {
+          "uk": "Щільний сир для сніданку та бутербродів.",
+          "en": "Firm cheese for breakfast and sandwiches.",
+          "sp": "Queso firme para el desayuno y los bocadillos."
+        }
+      },
+      {
+        "name": {"uk": "Сир копчений", "en": "Smoked cheese", "sp": "Queso ahumado"},
+        "price": "72",
+        "note": {
+          "uk": "Ароматний сир із м’яким копченим смаком.",
+          "en": "Aromatic cheese with a mild smoky flavor.",
+          "sp": "Queso aromático con suave sabor ahumado."
+        }
+      }
+    ]
+  },
+  "kefir": {
+    "title": {
+      "uk": "Кефір та молочні напої",
+      "en": "Kefir and dairy drinks",
+      "sp": "Kéfir y bebidas lácteas"
+    },
+    "image": "images/kefir.svg",
+    "products": [
+      {
+        "name": {"uk": "Кефір 1% 500 г", "en": "1% kefir 500 g", "sp": "Kéfir 1% 500 g"},
+        "price": "24",
+        "note": {
+          "uk": "Легкий кефір із живими культурами.",
+          "en": "Light kefir with live cultures.",
+          "sp": "Kéfir ligero con cultivos vivos."
+        }
+      },
+      {
+        "name": {"uk": "Кефір 2.5% 500 г", "en": "2.5% kefir 500 g", "sp": "Kéfir 2.5% 500 g"},
+        "price": "26",
+        "note": {
+          "uk": "Насиченіший смак для напоїв і млинців.",
+          "en": "A richer taste for drinks and pancakes.",
+          "sp": "Sabor más intenso para bebidas y panqueques."
+        }
+      },
+      {
+        "name": {"uk": "Кефір 1% 900 г", "en": "1% kefir 900 g", "sp": "Kéfir 1% 900 g"},
+        "price": "38",
+        "note": {
+          "uk": "Сімейний формат із нежирним складом.",
+          "en": "Family-size pack with a low-fat formula.",
+          "sp": "Formato familiar con fórmula baja en grasa."
+        }
+      },
+      {
+        "name": {"uk": "Кефір із корицею", "en": "Cinnamon kefir", "sp": "Kéfir con canela"},
+        "price": "31",
+        "note": {
+          "uk": "Ароматний кефір із натуральною корицею.",
+          "en": "Aromatic kefir with natural cinnamon.",
+          "sp": "Kéfir aromático con canela natural."
+        }
+      },
+      {
+        "name": {"uk": "Кефір пробіотик", "en": "Probiotic kefir", "sp": "Kéfir probiótico"},
+        "price": "34",
+        "note": {
+          "uk": "Кефір із додатковими пробіотичними культурами.",
+          "en": "Kefir with additional probiotic cultures.",
+          "sp": "Kéfir con cultivos probióticos adicionales."
+        }
+      }
+    ]
+  }
+}
