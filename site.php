@@ -7,7 +7,7 @@ namespace Lab8;
 require_once __DIR__ . '/classes.php';
 require_once __DIR__ . '/source_json.php';
 
-final class Site
+class Site
 {
     public function __construct(private SourceJson $source)
     {
@@ -17,8 +17,18 @@ final class Site
     {
         $lang = $_GET['lang'] ?? 'uk';
         $supported = ['uk', 'en', 'sp'];
+        $result = is_string($lang) && in_array($lang, $supported, true)
+            ? $lang
+            : ($_SESSION['lang'] ?? 'uk');
 
-        return is_string($lang) && in_array($lang, $supported, true) ? $lang : 'en';
+        if (!in_array($result, $supported, true)) {
+            $result = 'uk';
+        }
+        if (session_status() === PHP_SESSION_ACTIVE) {
+            $_SESSION['lang'] = $result;
+        }
+
+        return $result;
     }
 
     public function title(): string

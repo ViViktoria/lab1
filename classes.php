@@ -145,4 +145,14 @@ final class Sections extends Collection
 
         return new Section($this->source, (string) $item['value']);
     }
+
+    public function product(string $sectionKey, string|int $productKey): Product|false
+    {
+        $keys = $this->source->productKeys($sectionKey);
+        if (!in_array((string) $productKey, array_map('strval', $keys), true)) {
+            return false;
+        }
+
+        return new Product($this->source, $sectionKey, $productKey);
+    }
 }
