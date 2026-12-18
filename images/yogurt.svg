@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="220" viewBox="0 0 360 220">
+  <rect width="360" height="220" rx="24" fill="#eef7f6"/>
+  <rect x="118" y="36" width="124" height="148" rx="18" fill="#fff" stroke="#1d5b73" stroke-width="6"/>
+  <rect x="118" y="36" width="124" height="44" rx="18" fill="#f49aaf"/>
+  <circle cx="180" cy="112" r="38" fill="#f49aaf"/>
+  <circle cx="168" cy="103" r="7" fill="#ffd7df"/>
+  <circle cx="194" cy="118" r="7" fill="#ffd7df"/>
+  <text x="180" y="166" text-anchor="middle" fill="#123e50" font-family="Arial" font-size="18" font-weight="700">ЙОГУРТ</text>
+</svg>

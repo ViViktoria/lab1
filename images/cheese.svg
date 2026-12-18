@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="220" viewBox="0 0 360 220">
+  <rect width="360" height="220" rx="24" fill="#eef7f6"/>
+  <rect x="86" y="58" width="188" height="118" rx="12" fill="#fff" stroke="#1d5b73" stroke-width="6"/>
+  <rect x="86" y="58" width="188" height="38" rx="12" fill="#f2c94c"/>
+  <circle cx="132" cy="128" r="12" fill="#f5df8c"/>
+  <circle cx="178" cy="112" r="10" fill="#f5df8c"/>
+  <circle cx="225" cy="145" r="14" fill="#f5df8c"/>
+  <text x="180" y="192" text-anchor="middle" fill="#123e50" font-family="Arial" font-size="18" font-weight="700">СИР</text>
+</svg>
