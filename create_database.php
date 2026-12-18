@@ -18,7 +18,7 @@ $pdo = new PDO(
         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
     ]
 );
-$pdo->exec('pragma journal_mode = wal');
+$pdo->exec('pragma journal_mode = delete');
 $pdo->exec('pragma foreign_keys = on');
 
 $pdo->exec(<<<SQL

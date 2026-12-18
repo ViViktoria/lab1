@@ -22,7 +22,7 @@ final class SourceSqlite implements SourceInterface
             ]
         );
         $this->pdo->exec('pragma foreign_keys = on');
-        $this->pdo->exec('pragma journal_mode = wal');
+        $this->pdo->exec('pragma journal_mode = delete');
     }
 
     public function sectionKeys(): array
